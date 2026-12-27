@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.2</version>
+		<version>4.1.4</version>
 		<relativePath/>
 	</parent>
 	<groupId>io.github.carolinobaulino</groupId>
@@ -30,7 +30,7 @@
 		<java.version>25</java.version>
 		<spring-modulith.version>2.1.1</spring-modulith.version>
 		<!-- CVE-2026-110879: remove once Spring Boot manages Jackson >= 3.1.8 -->
-		<jackson-bom.version>3.1.8</jackson-bom.version>
+		<jackson-bom.version>3.1.10</jackson-bom.version>
 	</properties>
 	<dependencies>
 		<dependency>
